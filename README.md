@@ -22,4 +22,4 @@ An AI closet stylist that picks an outfit from the clothes you already own. Pre-
 
 ## Talk to me
 
-I'm happy to give a live demo or walk through the design.
+I'm happy to give a live demo or walk through the design. [Message me on LinkedIn](https://www.linkedin.com/in/faisal-bhuiyan-uid/).
