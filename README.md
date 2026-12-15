@@ -13,6 +13,12 @@ An AI closet stylist that picks an outfit from the clothes you already own. Pre-
 - AI explanations are checked against the facts before anyone sees them.
 - It works offline and without AI.
 
+## Also built: Lilfixr
+
+An AI-routed marketplace for everyday repairs. A working prototype, not launched.
+
+**[Read how it works and what is simulated →](https://github.com/faisalbhuiyan011-dot/lilfixr-showcase)**
+
 ## Code you can read: support refund agent
 
 A Claude agent that handles refund tickets for a made-up store. The model chooses what to do; code decides what is allowed.
