@@ -13,6 +13,16 @@ An AI closet stylist that picks an outfit from the clothes you already own. Pre-
 - AI explanations are checked against the facts before anyone sees them.
 - It works offline and without AI.
 
+## Code you can read: support refund agent
+
+A Claude agent that handles refund tickets for a made-up store. The model chooses what to do; code decides what is allowed.
+
+**[Read the code →](https://github.com/faisalbhuiyan011-dot/support-refund-agent)**
+
+- A custom MCP server is the only way the agent can see or change the store.
+- Refund limits and ownership checks are enforced in code, not in the prompt.
+- A 36-case eval suite, including prompt injection attempts. Live results are not published yet.
+
 ## What I work with
 
 - **Product:** discovery, prioritisation, trade-offs and AI feature design.
