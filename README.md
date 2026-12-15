@@ -20,6 +20,12 @@ An AI closet stylist that picks an outfit from the clothes you already own. Pre-
 - **Quality:** automated tests, evaluation sets for AI behaviour and continuous integration.
 - **How I build:** with an AI coding assistant (Claude Code), reviewing what ships.
 
+## Earlier work
+
+- **2024:** Photos app (Angular 17, TypeScript)
+- **2023:** Shopping cart (React, Redux Toolkit, Bootstrap)
+- **2021:** Carewell, a small web app (JavaScript)
+
 ## Talk to me
 
 I'm happy to give a live demo or walk through the design. [Message me on LinkedIn](https://www.linkedin.com/in/faisal-bhuiyan-uid/).
