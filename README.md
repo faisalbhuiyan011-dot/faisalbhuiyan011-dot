@@ -32,15 +32,30 @@ A Claude agent that handles refund tickets for a made-up store. The model choose
 ## What I work with
 
 - **Product:** discovery, prioritisation, trade-offs and AI feature design.
+- **AI:** Claude API, Google Gemini, agents and tool use, MCP, structured outputs, evals.
 - **Engineering:** TypeScript, React Native (Expo), Supabase, Postgres and LLM integration.
 - **Quality:** automated tests, evaluation sets for AI behaviour and continuous integration.
 - **How I build:** with an AI coding assistant (Claude Code), reviewing what ships.
 
 ## Earlier work
 
-- **2024:** Photos app (Angular 17, TypeScript)
-- **2023:** Shopping cart (React, Redux Toolkit, Bootstrap)
-- **2021:** Carewell, a small web app (JavaScript)
+- **2024–2026:** InCharge Energy, EV charging management platform (React, TypeScript, GraphQL, Databricks, Power BI)
+- **2023–2024:** Bank of America, financial platforms
+- **2020–2022:** Samsung, e-commerce checkout and payments
+- **2019–2020:** Comcast, migration of legacy systems to React
+- **2017–2019:** Kaiser Permanente, healthcare web apps
+- **Side projects:** Photos app (Angular), Shopping cart (React, Redux), Carewell (JavaScript)
+
+### EV charging management platform
+
+A web platform that operators use to run EV charging networks: sites, chargers, charging sessions, issues and reporting, shipped under more than one brand from one codebase. The code belongs to the company and is private.
+
+`React 18` · `TypeScript` · `Apollo GraphQL` · `Ant Design` · `Vite` · `Vitest`
+
+Over two years I shipped 200+ commits to it alongside the engineering team, including:
+
+- Features and fixes across site and charger management, the areas I worked in most.
+- Embedded performance reporting (Power BI and Databricks), with the permissions that control who sees it.
 
 ## Talk to me
 
