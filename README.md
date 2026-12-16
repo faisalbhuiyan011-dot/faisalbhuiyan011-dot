@@ -34,7 +34,9 @@ A Claude agent that handles refund tickets for a made-up store. The model choose
 - **Product:** discovery, prioritisation, trade-offs and AI feature design.
 - **AI:** generative AI, LLM applications, prompt engineering, AI agent design, model evaluation and guardrails, AI evaluation frameworks, AI product strategy.
 - **AI tools:** Claude API, Claude Code, Google Gemini, MCP, tool use, structured outputs.
-- **Engineering:** TypeScript, React Native (Expo), Supabase, Postgres and LLM integration.
+- **Frontend:** TypeScript, JavaScript, React, React Native (Expo), HTML, CSS, responsive design, accessibility (WCAG), Storybook.
+- **Backend and data:** Node.js, GraphQL, REST APIs, Supabase, Postgres, LLM integration.
+- **Cloud and tooling:** AWS, Azure, Jenkins, GitHub Actions, Git, Jest, Vitest, Figma.
 - **Quality:** automated tests, evaluation sets for AI behaviour and continuous integration.
 - **How I build:** with an AI coding assistant (Claude Code), reviewing what ships.
 
